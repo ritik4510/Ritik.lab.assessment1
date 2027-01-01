@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student ID Card</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial, sans-serif;
+        }
+
+        .id-card {
+            width: 320px;
+            background-color: white;
+            color: black;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0px 5px 15px gray;
+        }
+
+        .photo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid darkblue;
+            object-fit: cover;
+        }
+
+        .name {
+            background-color: darkblue;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        p {
+            font-size: 15px;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+
+        #about {
+            display: none;
+            margin-top: 15px;
+            background-color: lightblue;
+            color: darkblue;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="id-card">
+        
+        <img src="c:\Users\user\Desktop\coding\HTML\Experiments1to10\ritikself.jpeg" class="photo">
+        
+        <h2>STUDENT ID CARD</h2>
+
+        <hr>
+
+        <h2 class="name">Ritik Yadav</h2>
+
+        <p><b>Roll Number:</b> 101</p>
+
+        <p><b>Branch:</b> Computer Science</p>
+
+        <p><b>Email:</b> ritik@gmail.com</p>
+
+        <button onclick="showAbout()">About Me</button>
+
+        <div id="about">
+            <h3>About Me</h3>
+            <p>Hello! My name is Ritik Yadav.</p>
+            <p>I am a B.Tech student.</p>
+            <p>I am interested in programming and web development.</p>
+        </div>
+
+    </div>
+
+    <script>
+        function showAbout() {
+
+            let about = document.getElementById("about");
+
+            if (about.style.display === "block") {
+                about.style.display = "none";
+            }
+            else {
+                about.style.display = "block";
+            }
+
+        }
+    </script>
+
+</body>
+</html>
